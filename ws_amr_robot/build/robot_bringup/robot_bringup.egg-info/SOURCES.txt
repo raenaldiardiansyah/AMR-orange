@@ -15,11 +15,8 @@ robot_bringup/__init__.py
 robot_bringup/laser_restamper.py
 robot_bringup/odometry_node.py
 robot_bringup/stm32_bridge.py
-robot_bringup.egg-info/PKG-INFO
-robot_bringup.egg-info/SOURCES.txt
-robot_bringup.egg-info/dependency_links.txt
-robot_bringup.egg-info/entry_points.txt
-robot_bringup.egg-info/requires.txt
-robot_bringup.egg-info/top_level.txt
-robot_bringup.egg-info/zip-safe
+robot_bringup/teleop_keyboard.py
 rviz/default.rviz
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
