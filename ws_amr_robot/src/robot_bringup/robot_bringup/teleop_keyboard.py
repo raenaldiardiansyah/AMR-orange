@@ -15,8 +15,8 @@ class TeleopKeyboard(Node):
         self.cmd_vel_pub = self.create_publisher(Twist, '/cmd_vel', 10)
         
         # Velocity settings (m/s and rad/s)
-        self.linear_speed = 0.6    # 0.6 m/s = 600 mm/s
-        self.angular_speed = 0.7   # 0.7 rad/s = 700 mrad/s
+        self.linear_speed = 0.6    # m/s 
+        self.angular_speed = 0.8   # rad/s 
         
         self.current_v = 0.0
         self.current_w = 0.0
