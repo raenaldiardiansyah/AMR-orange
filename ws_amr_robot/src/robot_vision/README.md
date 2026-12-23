@@ -1,5 +1,18 @@
 # robot_vision
 
+> **Status: beta.** Baru diuji di laptop, belum berjalan di robot.
+
+| Bagian | Status |
+|---|---|
+| Deteksi objek YOLO11n + arah objek (`detection.py`, `camera.py`) | Lolos uji di laptop dengan gambar contoh |
+| Jarak objek dari depth (`depth.py`) | Lolos uji dengan data sintetis, belum dengan Kinect asli |
+| Pose AprilTag lewat modul ArUco OpenCV (`markers.py`) | Lolos uji dengan tag sintetis |
+| Kalibrasi kamera | Belum; masih memakai nilai umum Kinect v1 |
+| Node ROS 2 dan launch file | Belum dibuat |
+| Penghindaran halangan dari kamera | Belum ada; Nav2 memakai LiDAR |
+
+Uji ulang di laptop: `python tools_laptop/selfcheck.py`
+
 Kamera Kinect v1 untuk AMR: deteksi objek (YOLO11n), depth, AprilTag checkpoint.
 Rencana lengkap: `_dokumentasi_lokal/09_rencana_kamera_kinect.md` (lokal).
 
